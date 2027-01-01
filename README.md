@@ -60,8 +60,8 @@ A cada mensagem:
 Precisa de Python 3.11 ou mais novo.
 
 ```bash
-git clone https://github.com/Guisantosss/assistente-barbearia.git
-cd assistente-barbearia
+git clone https://github.com/Guisantosss/assistente-ia-barbearia.git
+cd assistente-ia-barbearia
 python -m venv .venv
 source .venv/bin/activate        # no Windows: .venv\Scripts\activate
 pip install -r requirements.txt
